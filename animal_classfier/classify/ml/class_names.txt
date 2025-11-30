@@ -1,0 +1,16 @@
+cat
+dog
+car
+airplane
+pizza
+apple
+person
+building
+tree
+chair
+bottle
+laptop
+phone
+keyboard
+street
+...
